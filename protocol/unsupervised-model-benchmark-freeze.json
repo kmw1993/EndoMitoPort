@@ -1,0 +1,41 @@
+{
+  "version": "1.0.0",
+  "frozen_at": "2026-08-04T07:00:00+08:00",
+  "question": "Do unsupervised multivariate models improve reconstruction of completely unseen cohort donor-level 19-module vectors beyond simple baselines?",
+  "input": {
+    "samples": "donor or donor-region pseudobulks from GSE159677, GSE169471, GSE210248 and GSE228643",
+    "features": "19 frozen module mean-log-CPM scores",
+    "important_boundary": "This benchmark evaluates module-vector reconstruction, not disease prediction or mechanistic validity."
+  },
+  "outer_validation": {
+    "scheme": "leave one entire cohort out",
+    "folds": ["GSE159677", "GSE169471", "GSE210248", "GSE228643"],
+    "leakage_control": "Held-out cohort contributes nothing to centering, scaling, rank selection, basis learning or threshold choice."
+  },
+  "inner_selection": {
+    "scheme": "leave one training donor out",
+    "grouping": "all material from a donor remains together",
+    "candidate_ranks": [1, 2, 3, 4, 5, 6],
+    "criterion": "lowest mean normalized RMSE; ties choose lower rank"
+  },
+  "models": {
+    "training_mean": "reconstruct every external sample by the training-feature mean vector",
+    "pca": "standardize with training mean and SD, fit PCA basis by SVD, project and reconstruct held-out samples",
+    "nmf": "training-only feature-min shift and global scale to nonnegative values; deterministic nonnegative double-SVD style initialization followed by 500 multiplicative-update iterations; external values below training minimum clipped at zero only for encoding",
+    "random_subspace": "500 deterministic random orthonormal bases at the PCA-selected rank, fit only in the 19-feature standardized space"
+  },
+  "metrics": {
+    "normalized_rmse": "RMSE in training-standardized feature space divided by the held-out vector root-mean-square magnitude; lower is better",
+    "sample_spearman": "Spearman correlation between observed and reconstructed 19-module vectors within each held-out sample; higher is better",
+    "feature_correlation": "correlation of observed and reconstructed values across held-out samples for each module; supportive only",
+    "improvement_over_mean": "mean-baseline normalized RMSE minus model normalized RMSE"
+  },
+  "success_rules": {
+    "model_improves": "positive mean improvement over the training-mean baseline in at least three of four outer cohorts",
+    "beats_random": "observed PCA improvement exceeds the 95th percentile of 500 matched-rank random-subspace improvements in at least three outer cohorts",
+    "complexity_value": "NMF must improve over PCA in at least three outer cohorts to justify a more complex state model",
+    "important_boundary": "Even successful reconstruction would demonstrate statistical covariance transport only, not disease-state or causal transport."
+  },
+  "seed": 260803,
+  "prohibited": ["cell-level split", "disease classifier", "using external cohort to choose rank", "post hoc module selection", "post hoc cohort exclusion"]
+}

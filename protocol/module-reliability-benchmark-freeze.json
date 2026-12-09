@@ -1,0 +1,39 @@
+{
+  "version": "1.0.0",
+  "frozen_at": "2026-08-04T06:00:00+08:00",
+  "modules": "frozen version 1.0.0, all 19 modules",
+  "datasets": {
+    "GSE159677": "three paired donors, calcified core minus proximal adjacent",
+    "GSE169471": "three IPAH versus four controls with at least 50 strict endothelial cells",
+    "GSE210248": "three PAH versus three controls, primary author-and-strict cell set",
+    "GSE228643": "three PHPF versus two controls, all donors above 30 strict endothelial cells"
+  },
+  "scoring_methods": {
+    "mean_log_cpm": "mean log1p CPM across frozen module genes",
+    "mean_gene_z": "mean gene-wise z score across donor pseudobulks within each cohort",
+    "mean_expression_percentile": "mean within-sample expression percentile across frozen module genes"
+  },
+  "bootstrap": {
+    "iterations": 1000,
+    "seed": 260803,
+    "unit": "donor or paired donor",
+    "paired_rule": "resample donor pairs with replacement",
+    "unpaired_rule": "resample case and control donors separately with replacement",
+    "metrics": ["direction stability", "2.5 and 97.5 percentile interval", "median effect"]
+  },
+  "gene_jackknife": {
+    "rule": "remove one frozen gene at a time from each module and recompute the same cohort contrast",
+    "metrics": ["direction stability", "maximum absolute effect drift", "most influential gene"]
+  },
+  "shared_gene_sensitivity": {
+    "rule": "remove every gene appearing in more than one frozen module",
+    "minimum_remaining_genes": 5,
+    "metrics": ["direction preservation", "absolute effect drift"]
+  },
+  "success_interpretation": {
+    "technically_stable": "bootstrap direction stability at least 0.80, gene-jackknife direction stability at least 0.90, and all three scoring methods have the same direction",
+    "highly_stable": "technically stable plus shared-gene deletion preserves direction when at least five independent genes remain",
+    "important_boundary": "Technical stability does not establish biological truth, cross-cohort portability, mitochondrial function or causality."
+  },
+  "no_posthoc_changes": ["module membership", "cohort inclusion", "cell gate", "bootstrap threshold", "direction threshold", "scoring methods"]
+}

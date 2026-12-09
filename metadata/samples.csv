@@ -1,0 +1,29 @@
+cohort_id,sample_id,donor_id,condition,region,assay,biological_independent,notes
+GSE159677,GSM4837523,GSE159677_P1,atherosclerosis,calcified_core,scRNA-seq,false,paired with GSM4837524
+GSE159677,GSM4837524,GSE159677_P1,atherosclerosis,proximal_adjacent,scRNA-seq,false,not healthy control
+GSE159677,GSM4837525,GSE159677_P2,atherosclerosis,calcified_core,scRNA-seq,false,paired with GSM4837526
+GSE159677,GSM4837526,GSE159677_P2,atherosclerosis,proximal_adjacent,scRNA-seq,false,not healthy control
+GSE159677,GSM4837527,GSE159677_P3,atherosclerosis,calcified_core,scRNA-seq,false,paired with GSM4837528
+GSE159677,GSM4837528,GSE159677_P3,atherosclerosis,proximal_adjacent,scRNA-seq,false,not healthy control
+GSE169471,GSM5206779,SC17,IPAH,whole_lung,scRNA-seq,true,21-year male
+GSE169471,GSM5206780,SC161,IPAH,whole_lung,scRNA-seq,true,50-year female
+GSE169471,GSM5206781,SC207,IPAH,whole_lung,scRNA-seq,true,36-year female
+GSE169471,GSM5206782,SC14,control,whole_lung,scRNA-seq,true,76-year male
+GSE169471,GSM5206783,SC31,control,whole_lung,scRNA-seq,false,same donor as SC31D
+GSE169471,GSM5206784,SC31,control,whole_lung,scRNA-seq,false,same donor as SC31
+GSE169471,GSM5206785,SC45,control,whole_lung,scRNA-seq,true,55-year male
+GSE169471,GSM5206786,SC56,control,whole_lung,scRNA-seq,true,57-year female
+GSE169471,GSM5206787,SC59,control,whole_lung,scRNA-seq,true,18-year male
+GSE169471,GSM5206788,SC156,control,whole_lung_lower,scRNA-seq,false,same donor as SC156 upper
+GSE169471,GSM5206789,SC156,control,whole_lung_upper,scRNA-seq,false,same donor as SC156 lower
+GSE210248,GSM6424655,Donor_1,control,pulmonary_artery,scRNA-seq,true,human
+GSE210248,GSM6424656,Donor_2,control,pulmonary_artery,scRNA-seq,true,human
+GSE210248,GSM6424657,Donor_3,control,pulmonary_artery,scRNA-seq,true,human
+GSE210248,GSM6424658,PAH_1,PAH,pulmonary_artery,scRNA-seq,true,human
+GSE210248,GSM6424659,PAH_2,PAH,pulmonary_artery,scRNA-seq,true,human
+GSE210248,GSM6424660,PAH_3,PAH,pulmonary_artery,scRNA-seq,true,human
+GSE228643,GSM7134356,Donor_4,control,pulmonary_artery,scRNA-seq,true,human
+GSE228643,GSM7134357,Donor_5,control,pulmonary_artery,scRNA-seq,true,human
+GSE228643,GSM7134358,PHPF_1,fibrosis_associated_PH,pulmonary_artery,scRNA-seq,true,human
+GSE228643,GSM7134359,PHPF_2,fibrosis_associated_PH,pulmonary_artery,scRNA-seq,true,human
+GSE228643,GSM7134360,PHPF_3,fibrosis_associated_PH,pulmonary_artery,scRNA-seq,true,human

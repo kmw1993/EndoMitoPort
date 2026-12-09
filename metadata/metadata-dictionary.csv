@@ -1,0 +1,33 @@
+field,level,type,required,allowed_or_format,description
+cohort_id,cohort,string,yes,stable slug,Public dataset cohort identifier
+dataset_accession,cohort,string,yes,repository accession or stable project ID,Primary public identifier
+donor_id,donor,string,yes,cohort-prefixed pseudonym,Minimum independent biological unit
+sample_id,sample,string,yes,cohort-prefixed identifier,Biological sample identifier
+library_id,library,string,yes,cohort-prefixed identifier,Sequencing library identifier
+disease_context,donor,categorical,yes,atherosclerosis|ischemic_heart_disease|heart_failure|pulmonary_hypertension|control,Primary disease context
+case_status,donor,categorical,yes,case|control|adjacent|unknown,Analysis group
+disease_subtype,donor,string,no,controlled project vocabulary,Clinical subtype
+organ,sample,categorical,yes,artery|heart|lung|other,Organ
+vascular_bed,sample,string,yes,controlled project vocabulary,Anatomic vascular bed
+tissue_region,sample,string,no,controlled project vocabulary,Pathological or anatomic region
+assay,library,categorical,yes,scRNA-seq|snRNA-seq|snATAC-seq|spatial_transcriptomics|spatial_proteomics|other,Assay type
+platform,library,string,yes,manufacturer and chemistry,Platform
+batch,library,string,no,repository or study batch,Batch identifier
+sex,donor,categorical,no,female|male|intersex|unknown,Reported sex
+age,donor,number,no,years,Age at collection
+ancestry,donor,string,no,reported term,Reported ancestry
+smoking,donor,string,no,never|former|current|unknown,Smoking
+bmi,donor,number,no,kg/m2,Body mass index
+diabetes,donor,string,no,yes|no|unknown,Diabetes
+hypertension,donor,string,no,yes|no|unknown,Hypertension
+renal_function,donor,string,no,reported unit,Renal function
+medication,donor,string,no,semicolon-separated,Relevant medication
+tissue_ischemia_time,sample,number,no,minutes,Procurement ischemia time
+original_cell_label,cell,string,no,source label,Original annotation
+harmonized_cell_label,cell,string,no,project vocabulary,Harmonized annotation
+endothelial_subtype,cell,string,no,arterial|venous|capillary|lymphatic|activated|cycling|EndMT_like|other,Endothelial subtype
+n_genes,cell,integer,no,nonnegative,Detected genes
+n_counts,cell,integer,no,nonnegative,UMI or count total
+mitochondrial_fraction,cell,number,no,0-1,Mitochondrial transcript fraction
+qc_pass,cell,boolean,no,true|false,Project QC decision
+split,donor,categorical,no,train|validation|test|external,Donor-level split

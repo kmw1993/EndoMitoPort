@@ -1,0 +1,53 @@
+stage,step,status,artifact,verification
+0,0.1,complete,project directories,directory audit
+0,0.2,complete,protocol/research-charter.md,manual boundary review
+0,0.3,complete,protocol/analysis-config.yaml and environment/README.md,milestone validation
+1,1.1,complete,data-catalog/search-strategies.md,URL and query audit
+1,1.2,complete,data-catalog/datasets.csv,accession and download audit
+1,1.3,complete,data-catalog/quality-scoring.md,quality scoring review
+1,1.4,complete,data-catalog/frozen-cohort-roles.csv,continue criteria audit
+2,2.1,complete,gene-modules/module_sources_v1.csv,source URL audit
+2,2.2,complete,gene-modules/modules-v1.0.0.csv,gene symbol and membership checks
+2,2.3,complete,gene-modules/module_overlap_audit_v1.csv,automated overlap test
+2,2.4,complete,gene-modules/modules-v1.0.0.gmt and json,format and SHA256 validation
+3,3.1,complete,results/download-audit.json,SHA256 and archive audit for nine cohorts
+3,3.2,complete,data/processed/GSE159677-qc.rds,three-donor paired preprocessing audit
+3,3.3,complete,data/processed/GSE169471-GSM*-qc.rds,eleven-library nine-donor checkpoint audit
+4,4.1,failed_preanalysis,results/discovery-module-scoring,permissive gate failed purity audit and retained for transparency
+4,4.2,complete,results/endothelial-purity-audit,marker-set contamination audit
+4,4.3,complete,results/strict-endothelial-gate,strict gate coverage audit
+4,4.4,complete,results/strict-endothelial-module-scoring,19 modules and donor-level effect validation
+5,5.1,failed_audit,results/discovery-endothelial-annotation,version 1 rejected for donor-dominated clusters and implausible carotid labels
+5,5.2,complete,results/discovery-endothelial-annotation-v2,Harmony donor correction used only for clustering and two-axis annotation
+5,5.3,complete,protocol/endothelial-annotation-freeze-v2.json,annotation rules frozen before external outcome analysis
+6,6.1,complete,protocol/GSE210248-replication-freeze.json,replication cell sets and thresholds frozen prospectively
+6,6.2,failed_replication,results/GSE210248-replication,5 of 19 directions concordant and effect Spearman correlation minus 0.444
+7,7.1,blocked_metadata,GSE131778 donor projection,pooled matrix lacks trustworthy cell-to-donor mapping
+7,7.2,weak_supportive,results/GSE155512-arterial-projection,two eligible donors positive but leave-one-module-out stability limited
+8,8.1,complete,protocol/GSE228643-cross-etiology-freeze.json,cross-etiology criteria frozen before analysis
+8,8.2,failed_validation,results/GSE228643-cross-etiology,only 2 of 19 modules three-way concordant and independent-replication correlation minus 0.153
+9,9.1,complete,results/arterial-projection-negative-controls,500 expression-matched null libraries and 8 paired-label configurations
+9,9.2,failed_validation,results/arterial-projection-negative-controls/negative-control-summary.csv,empirical P 0.577 and random all-positive fraction 0.68
+10,10.1,downgraded,results/checkpoint-2026-08-04-stage3.md,conserved-state hypothesis not supported; continue as portability benchmark
+11,11.1,complete,protocol/module-reliability-benchmark-freeze.json,reliability criteria frozen before analysis
+11,11.2,complete,results/module-reliability-benchmark,1000 donor bootstraps 1208 gene jackknifes shared-gene deletion and three scoring methods
+11,11.3,complete,results/module-reliability-benchmark/module-reliability-portability-classification.csv,0 modules satisfy internal reliability gate stability and three-way portability
+11,11.4,complete,figures/module-reliability-benchmark/figure2-module-reliability.png,deterministic figure and source data verified
+12,12.1,complete,protocol/unsupervised-model-benchmark-freeze.json,outer cohort and inner donor holdout rules frozen before modeling
+12,12.2,complete,results/unsupervised-model-benchmark,PCA NMF training-mean and 2000 random-subspace evaluations
+12,12.3,complete,figures/unsupervised-model-benchmark/figure3-unsupervised-model-benchmark.png,PCA beats mean and random subspaces in all four folds; NMF loses to PCA on primary metric
+12,12.4,complete,protocol/donor-aware-portability-checklist.md,reusable validation and reporting checklist
+13,13.1,complete,reports/end-to-end-benchmark-report.md,reader-facing report covers all audits results and claim boundaries
+13,13.2,complete,figures/study-flow/figure0-study-flow.svg,native editable vector flow figure XML validated
+13,13.3,complete,reports/figure-source-data-guide.md,all main figures mapped to source CSVs and generation scripts
+13,13.4,complete,manuscript/full-manuscript-draft.md,complete abstract Introduction Methods Results Discussion limitations and declarations
+13,13.5,complete,manuscript/full-manuscript-draft.docx,editable Word draft UTF-8 roundtrip validated
+13,13.6,complete,results/delivery/artifact-manifest.csv,SHA256 portable artifact manifest and manuscript number checks
+14,14.1,complete,data-catalog/cohort-publication-mapping.csv,eight accession publication mappings verified with explicit provenance boundaries
+14,14.2,complete,manuscript/references.md,31 verified biological methodological and source-cohort references
+14,14.3,complete,manuscript/full-manuscript-draft.md,Author Summary citations PH-PF terminology and corrected cohort provenance integrated
+14,14.4,complete,reports/journal-fit-assessment-2026-08-04.md,PLOS Computational Biology selected as primary target with GigaScience alternative
+14,14.5,complete,scripts/reproduce_delivery.py,one-command manuscript figure validation and artifact-manifest entry point
+15,15.1,complete,manuscript/submission-manuscript.md,publication language refined and all four figures and tables cited in Results
+15,15.2,complete,manuscript/submission-manuscript-with-figures.docx,four figures and four editable tables placed after references
+15,15.3,complete,scripts/validate_submission_manuscript.py,figure table order caption media and publication-language checks passed

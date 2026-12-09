@@ -1,0 +1,20 @@
+{
+  "version": "1.0.0",
+  "frozen_at": "2026-08-04T05:20:00+08:00",
+  "cohort": "GSE228643",
+  "role": "cross_etiology_pulmonary_hypertension_test",
+  "design": {"case": ["PHPF_1", "PHPF_2", "PHPF_3"], "control": ["Donor_4", "Donor_5"], "independent_unit": "donor"},
+  "cell_gate": "strict_endothelial_v1",
+  "primary_minimum_cells_per_donor": 30,
+  "sensitivity": "all donors with at least 10 strict endothelial cells",
+  "normalization": "sum raw counts by donor then log1p CPM",
+  "module_features": "all 19 frozen modules version 1.0.0",
+  "comparisons": {
+    "discovery": "GSE169471 strict primary IPAH minus control effects",
+    "independent_pah_replication": "GSE210248 primary author-and-strict PAH minus control effects",
+    "cross_etiology": "GSE228643 PHPF minus control effects"
+  },
+  "success_rule": "A shared pulmonary-hypertension module must have the same direction in GSE169471, GSE210248 and GSE228643. Overall effect vectors must not be described as conserved unless both pairwise Spearman correlations are positive and direction concordance exceeds 0.5.",
+  "statistics": {"effect": "Hedges g", "test": "two-sided Wilcoxon descriptive", "multiple_testing": "Benjamini-Hochberg across 19 modules", "no_retraining": true, "no_module_selection": true, "no_threshold_tuning": true},
+  "claim_boundary": "Cross-etiology transcriptomic consistency only; two controls limit precision and this dataset cannot establish causal or functional mitochondrial effects."
+}

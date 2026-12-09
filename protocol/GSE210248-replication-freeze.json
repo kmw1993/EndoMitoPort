@@ -1,0 +1,31 @@
+{
+  "version": "1.0.0",
+  "frozen_at": "2026-08-04T04:42:00+08:00",
+  "cohort": "GSE210248",
+  "role": "untouched_pah_replication",
+  "donor_unit": "new.ident",
+  "condition_mapping": {"Donor": "control", "PAH": "PAH"},
+  "available_donors": {"control": ["Donor_1", "Donor_2", "Donor_3"], "PAH": ["PAH_1", "PAH_2", "PAH_3"]},
+  "cell_sets": {
+    "primary": "author Cell_annotation starts with Endo AND frozen strict_endothelial_v1 gate",
+    "sensitivity_author": "author Cell_annotation starts with Endo regardless of strict gate",
+    "sensitivity_strict": "frozen strict_endothelial_v1 gate regardless of author label"
+  },
+  "donor_coverage": {
+    "primary_minimum_cells": 10,
+    "rationale": "All six independent donors are retained for donor-level replication when the author label and strict molecular gate agree; low coverage is reported and never treated as extra replication.",
+    "secondary_minimum_30_cells": "Repeat primary cell-set analysis after excluding donor pseudobulks with fewer than 30 cells.",
+    "preferred_50_cell_threshold": "Report as coverage audit; not required because this small external cohort contains only three donors per group and uses independent author annotation plus the frozen gate."
+  },
+  "normalization": "sum raw counts by donor, then log1p CPM",
+  "features": "frozen 19 modules version 1.0.0",
+  "statistics": {
+    "effect": "PAH minus control mean difference and Hedges g",
+    "test": "two-sided Wilcoxon reported descriptively",
+    "replication_success": "same direction as GSE169471 strict primary analysis",
+    "multiple_testing": "Benjamini-Hochberg across 19 modules",
+    "no_retraining": true,
+    "no_threshold_tuning": true
+  },
+  "claim_boundary": "Independent transcriptomic replication only; no functional or causal claim."
+}

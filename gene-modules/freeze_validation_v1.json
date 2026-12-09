@@ -1,0 +1,12 @@
+{
+  "version": "1.0.0",
+  "freeze_date": "2026-08-03",
+  "planned_classes": 16,
+  "scoring_modules": 19,
+  "total_memberships": 308,
+  "unique_genes": 273,
+  "overlap_genes": 31,
+  "min_module_size": 9,
+  "max_module_size": 30,
+  "validation_errors": []
+}

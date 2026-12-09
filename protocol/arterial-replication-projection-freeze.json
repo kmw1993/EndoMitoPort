@@ -1,0 +1,28 @@
+{
+  "version": "1.0.0",
+  "frozen_at": "2026-08-04T05:00:00+08:00",
+  "discovery": "GSE159677 paired calcified core versus proximal adjacent tissue",
+  "replication": ["GSE155512", "GSE131778"],
+  "important_boundary": "Replication cohorts contain plaque tissue without healthy or paired adjacent tissue. They can test frozen state projection, not reproduce a core-versus-adjacent disease contrast.",
+  "cell_gate": "strict_endothelial_v1",
+  "minimum_cells_per_donor": 30,
+  "module_features": "all 19 frozen modules version 1.0.0",
+  "discovery_reference": {
+    "input": "GSE159677 strict donor-region module scores",
+    "standardization": "For each module, standardize the six discovery pseudobulks using discovery-only mean and standard deviation.",
+    "centroids": "Average standardized vectors separately for calcified core and proximal adjacent regions.",
+    "weights": "No post hoc module selection or weighting; all 19 modules have equal weight after discovery standardization."
+  },
+  "external_projection": {
+    "normalization": "External donor raw-count pseudobulk converted to log1p CPM.",
+    "platform_alignment": "For each external donor, convert its 19 module scores to within-vector ranks before Spearman similarity to rank-transformed frozen centroids.",
+    "primary_metric": "similarity_to_core minus similarity_to_adjacent",
+    "supportive_success": "Positive delta similarity in every eligible independent external donor.",
+    "sensitivity": ["strict endothelial gate", "permissive endothelial gate if available", "leave-one-module-out projection"],
+    "no_retraining": true,
+    "no_module_selection": true,
+    "no_threshold_tuning": true
+  },
+  "GSE131778_boundary": "Do not perform donor-level inference until each processed-matrix cell can be mapped to one of four donors. The current merged matrix lacks a trustworthy donor identifier.",
+  "claim_boundary": "A positive result supports frozen multivariate state portability across plaque cohorts; it does not establish disease association, causality or mitochondrial function."
+}

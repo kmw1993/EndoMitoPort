@@ -1,0 +1,71 @@
+project:
+  id: endothelial-mitochondrial-atlas
+  version: 1.0.0
+  frozen_at: 2026-08-03T10:32:00+08:00
+  species: Homo sapiens
+random_seed: 260803
+paths:
+  catalog: data-catalog/datasets.csv
+  exclusions: data-catalog/exclusions.csv
+  modules_csv: gene-modules/modules-v1.0.0.csv
+  modules_gmt: gene-modules/modules-v1.0.0.gmt
+  modules_json: gene-modules/modules-v1.0.0.json
+  raw_data: data/raw
+  processed_data: data/processed
+splitting:
+  unit: donor_id
+  train_fraction: 0.60
+  validation_fraction: 0.20
+  test_fraction: 0.20
+  small_cohort_strategy: leave_one_donor_out
+  keep_all_donor_material_together: true
+quality:
+  minimum_donors_per_group_preferred: 5
+  minimum_donors_per_group_absolute: 3
+  minimum_endothelial_cells_per_donor_preferred: 50
+  exclude_batch_disease_complete_confounding: true
+  high_mito_fraction_policy: sensitivity_analysis_not_blanket_exclusion
+state_discovery:
+  methods: [consensus_nmf, topic_model, robust_factor_analysis]
+  rank_min: 3
+  rank_max: 12
+  bootstrap_repeats: 100
+  freeze_before_external_mapping: true
+statistics:
+  primary_unit: donor_pseudobulk
+  supportive_model: cell_level_mixed_effects
+  meta_analysis: random_effects
+  bootstrap_unit: donor
+  multiple_testing: benjamini_hochberg
+  alpha: 0.05
+validation:
+  minimum_independent_cohorts: 2
+  minimum_disease_contexts_or_vascular_beds: 3
+  allow_two_vascular_beds_as_alternative: true
+  require_spatial_null_model: true
+candidate_nodes:
+  - OPA1
+  - IMMT
+  - PHB1
+  - PHB2
+  - ATAD3A
+  - TFAM
+  - MICU1
+  - MCU
+  - DNM1L
+  - RHOT1
+  - RHOT2
+  - RICTOR
+  - VDAC1
+  - BAX
+  - BAK1
+  - PPIF
+  - PINK1
+  - PRKN
+  - MB21D1
+  - TMEM173
+claim_boundaries:
+  direct_mitoxyperiosis_claim: false
+  direct_organelle_contact_claim: false
+  virtual_knockout_is_experimental_causality: false
+  computational_drug_is_therapeutic_efficacy: false

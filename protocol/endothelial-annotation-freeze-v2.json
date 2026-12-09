@@ -1,0 +1,47 @@
+{
+  "version": "2.0.0",
+  "frozen_at": "2026-08-04T04:30:00+08:00",
+  "input_gate": "strict_endothelial_v1",
+  "clustering": {
+    "normalization": "Seurat log normalization",
+    "variable_features": 2500,
+    "excluded_variable_feature_patterns": ["^MT-", "^RPS", "^RPL"],
+    "regressors": ["nCount_RNA", "percent.mt"],
+    "pca_dimensions": 20,
+    "harmony_group": "donor_id",
+    "harmony_theta": 1,
+    "harmony_lambda": 1,
+    "primary_resolution": 0.4,
+    "audit_resolutions": [0.2, 0.6],
+    "random_seed": 260803,
+    "use_boundary": "Harmony coordinates are used only for clustering and vascular identity. Disease effects are estimated from uncorrected raw-count donor pseudobulk."
+  },
+  "identity": {
+    "labels": ["arterial", "capillary_general", "capillary_aerocyte", "venous_postcapillary", "lymphatic", "blood_vascular_unclassified"],
+    "confidence_z_margin": {"high": 0.8, "moderate": 0.35, "low": 0.0},
+    "carotid_rule": "Non-arterial blood vascular identities are collapsed to blood_vascular_unclassified because the tissue does not support reliable capillary-versus-venous resolution.",
+    "main_blood_vascular_analysis": "Exclude lymphatic identity and clusters with maximum donor fraction greater than 0.80; retain blood_vascular_unclassified cells.",
+    "subtype_analysis": "Use only high or moderate identity confidence, exclude lymphatic and donor-dominated clusters, and require at least 30 cells per donor-subtype pseudobulk.",
+    "donor_dominated_cluster_threshold": 0.8,
+    "minimum_cells_per_donor_subtype": 30
+  },
+  "functional_states": {
+    "representation": "continuous marker scores",
+    "states": ["inflammatory_activated", "angiogenic", "proliferating", "endmt_like", "quiescent_antithrombotic"],
+    "rule": "Do not force mutually exclusive state labels and do not use disease labels to choose state thresholds."
+  },
+  "external_projection": {
+    "retraining": false,
+    "marker_changes": false,
+    "threshold_changes": false,
+    "module_changes": false,
+    "allowed": "Apply strict gate, the frozen identity marker library, confidence thresholds, donor-dominance audit and frozen mitochondrial module library to external cohorts.",
+    "primary_replication": "GSE210248"
+  },
+  "known_limitations": [
+    "Marker-cluster annotation is not equivalent to an experimentally validated reference label.",
+    "Low-confidence blood vascular cells are retained only in the overall blood vascular analysis.",
+    "Lymphatic cells are excluded from the main blood vascular disease analysis.",
+    "Donor correction is never used to calculate disease effect expression values."
+  ]
+}

@@ -1,0 +1,103 @@
+﻿version,machine_id,natural_name,source_order,source_url_or_doi,evidence_type
+1.0.0,EMMA_OXPHOS_RC_V1,氧化磷酸化与呼吸链能力,1,https://www.broadinstitute.org/mitocarta/mitocarta30-inventory-mammalian-mitochondrial-proteins-and-pathways,MitoCarta 3.0直接注释；Reactome/GO通路；MSigDB整理集；复合体生物学共识
+1.0.0,EMMA_OXPHOS_RC_V1,氧化磷酸化与呼吸链能力,2,https://doi.org/10.1093/nar/gkaa1011,MitoCarta 3.0直接注释；Reactome/GO通路；MSigDB整理集；复合体生物学共识
+1.0.0,EMMA_OXPHOS_RC_V1,氧化磷酸化与呼吸链能力,3,https://reactome.org/content/detail/R-HSA-611105,MitoCarta 3.0直接注释；Reactome/GO通路；MSigDB整理集；复合体生物学共识
+1.0.0,EMMA_OXPHOS_RC_V1,氧化磷酸化与呼吸链能力,4,https://www.ebi.ac.uk/QuickGO/term/GO:0006119,MitoCarta 3.0直接注释；Reactome/GO通路；MSigDB整理集；复合体生物学共识
+1.0.0,EMMA_OXPHOS_RC_V1,氧化磷酸化与呼吸链能力,5,https://www.gsea-msigdb.org/gsea/msigdb/human/collections.jsp,MitoCarta 3.0直接注释；Reactome/GO通路；MSigDB整理集；复合体生物学共识
+1.0.0,EMMA_TCA_CARBON_V1,线粒体TCA循环与丙酮酸输入,1,https://www.broadinstitute.org/mitocarta/mitocarta30-inventory-mammalian-mitochondrial-proteins-and-pathways,MitoCarta 3.0代谢通路；Reactome/GO；酶复合体直接功能
+1.0.0,EMMA_TCA_CARBON_V1,线粒体TCA循环与丙酮酸输入,2,https://doi.org/10.1093/nar/gkaa1011,MitoCarta 3.0代谢通路；Reactome/GO；酶复合体直接功能
+1.0.0,EMMA_TCA_CARBON_V1,线粒体TCA循环与丙酮酸输入,3,https://reactome.org/content/detail/R-HSA-71403,MitoCarta 3.0代谢通路；Reactome/GO；酶复合体直接功能
+1.0.0,EMMA_TCA_CARBON_V1,线粒体TCA循环与丙酮酸输入,4,https://www.ebi.ac.uk/QuickGO/term/GO:0006099,MitoCarta 3.0代谢通路；Reactome/GO；酶复合体直接功能
+1.0.0,EMMA_TCA_CARBON_V1,线粒体TCA循环与丙酮酸输入,5,https://www.gsea-msigdb.org/gsea/msigdb/human/collections.jsp,MitoCarta 3.0代谢通路；Reactome/GO；酶复合体直接功能
+1.0.0,EMMA_MITO_CA_HOMEOSTASIS_V1,线粒体钙摄取、门控与外排,1,https://www.broadinstitute.org/mitocarta/mitocarta30-inventory-mammalian-mitochondrial-proteins-and-pathways,MitoCarta 3.0；GO；MCU与MICU1原始发现研究
+1.0.0,EMMA_MITO_CA_HOMEOSTASIS_V1,线粒体钙摄取、门控与外排,2,https://doi.org/10.1093/nar/gkaa1011,MitoCarta 3.0；GO；MCU与MICU1原始发现研究
+1.0.0,EMMA_MITO_CA_HOMEOSTASIS_V1,线粒体钙摄取、门控与外排,3,https://www.ebi.ac.uk/QuickGO/term/GO:0006851,MitoCarta 3.0；GO；MCU与MICU1原始发现研究
+1.0.0,EMMA_MITO_CA_HOMEOSTASIS_V1,线粒体钙摄取、门控与外排,4,https://doi.org/10.1038/nature10234,MitoCarta 3.0；GO；MCU与MICU1原始发现研究
+1.0.0,EMMA_MITO_CA_HOMEOSTASIS_V1,线粒体钙摄取、门控与外排,5,https://doi.org/10.1038/nature10230,MitoCarta 3.0；GO；MCU与MICU1原始发现研究
+1.0.0,EMMA_MITO_CA_HOMEOSTASIS_V1,线粒体钙摄取、门控与外排,6,https://doi.org/10.1038/nature09047,MitoCarta 3.0；GO；MCU与MICU1原始发现研究
+1.0.0,EMMA_ROS_GENERATION_V1,线粒体相关ROS生成倾向,1,https://www.broadinstitute.org/mitocarta/mitocarta30-inventory-mammalian-mitochondrial-proteins-and-pathways,MitoCarta呼吸链/氧化酶注释；GO/MSigDB氧化应激集；机制文献
+1.0.0,EMMA_ROS_GENERATION_V1,线粒体相关ROS生成倾向,2,https://doi.org/10.1093/nar/gkaa1011,MitoCarta呼吸链/氧化酶注释；GO/MSigDB氧化应激集；机制文献
+1.0.0,EMMA_ROS_GENERATION_V1,线粒体相关ROS生成倾向,3,https://www.ebi.ac.uk/QuickGO/term/GO:0045730,MitoCarta呼吸链/氧化酶注释；GO/MSigDB氧化应激集；机制文献
+1.0.0,EMMA_ROS_GENERATION_V1,线粒体相关ROS生成倾向,4,https://www.gsea-msigdb.org/gsea/msigdb/human/collections.jsp,MitoCarta呼吸链/氧化酶注释；GO/MSigDB氧化应激集；机制文献
+1.0.0,EMMA_ROS_GENERATION_V1,线粒体相关ROS生成倾向,5,https://doi.org/10.1016/j.freeradbiomed.2016.12.011,MitoCarta呼吸链/氧化酶注释；GO/MSigDB氧化应激集；机制文献
+1.0.0,EMMA_ROS_DETOX_V1,线粒体ROS清除与硫氧还防御,1,https://www.broadinstitute.org/mitocarta/mitocarta30-inventory-mammalian-mitochondrial-proteins-and-pathways,MitoCarta抗氧化通路；GO/MSigDB；酶学直接功能
+1.0.0,EMMA_ROS_DETOX_V1,线粒体ROS清除与硫氧还防御,2,https://doi.org/10.1093/nar/gkaa1011,MitoCarta抗氧化通路；GO/MSigDB；酶学直接功能
+1.0.0,EMMA_ROS_DETOX_V1,线粒体ROS清除与硫氧还防御,3,https://www.ebi.ac.uk/QuickGO/term/GO:0000302,MitoCarta抗氧化通路；GO/MSigDB；酶学直接功能
+1.0.0,EMMA_ROS_DETOX_V1,线粒体ROS清除与硫氧还防御,4,https://www.ebi.ac.uk/QuickGO/term/GO:0072593,MitoCarta抗氧化通路；GO/MSigDB；酶学直接功能
+1.0.0,EMMA_ROS_DETOX_V1,线粒体ROS清除与硫氧还防御,5,https://www.gsea-msigdb.org/gsea/msigdb/human/collections.jsp,MitoCarta抗氧化通路；GO/MSigDB；酶学直接功能
+1.0.0,EMMA_GSH_COQ_DEFENSE_V1,谷胱甘肽与CoQ脂质抗氧化防御,1,https://www.broadinstitute.org/mitocarta/mitocarta30-inventory-mammalian-mitochondrial-proteins-and-pathways,MitoCarta CoQ与抗氧化通路；Reactome/GO；FSP1原始研究
+1.0.0,EMMA_GSH_COQ_DEFENSE_V1,谷胱甘肽与CoQ脂质抗氧化防御,2,https://doi.org/10.1093/nar/gkaa1011,MitoCarta CoQ与抗氧化通路；Reactome/GO；FSP1原始研究
+1.0.0,EMMA_GSH_COQ_DEFENSE_V1,谷胱甘肽与CoQ脂质抗氧化防御,3,https://reactome.org/content/detail/R-HSA-2142789,MitoCarta CoQ与抗氧化通路；Reactome/GO；FSP1原始研究
+1.0.0,EMMA_GSH_COQ_DEFENSE_V1,谷胱甘肽与CoQ脂质抗氧化防御,4,https://www.ebi.ac.uk/QuickGO/term/GO:0006744,MitoCarta CoQ与抗氧化通路；Reactome/GO；FSP1原始研究
+1.0.0,EMMA_GSH_COQ_DEFENSE_V1,谷胱甘肽与CoQ脂质抗氧化防御,5,https://doi.org/10.1038/s41586-019-1705-2,MitoCarta CoQ与抗氧化通路；Reactome/GO；FSP1原始研究
+1.0.0,EMMA_GSH_COQ_DEFENSE_V1,谷胱甘肽与CoQ脂质抗氧化防御,6,https://doi.org/10.1038/s41586-019-1707-0,MitoCarta CoQ与抗氧化通路；Reactome/GO；FSP1原始研究
+1.0.0,EMMA_LIPID_PEROX_SUSCEPTIBILITY_V1,多不饱和脂质过氧化易感性,1,https://reactome.org/content/detail/R-HSA-9716542,Reactome ferroptosis；GO/MSigDB；ACSL4、LPCAT3和GPX4原始研究
+1.0.0,EMMA_LIPID_PEROX_SUSCEPTIBILITY_V1,多不饱和脂质过氧化易感性,2,https://www.ebi.ac.uk/QuickGO/term/GO:0016491,Reactome ferroptosis；GO/MSigDB；ACSL4、LPCAT3和GPX4原始研究
+1.0.0,EMMA_LIPID_PEROX_SUSCEPTIBILITY_V1,多不饱和脂质过氧化易感性,3,https://www.gsea-msigdb.org/gsea/msigdb/human/collections.jsp,Reactome ferroptosis；GO/MSigDB；ACSL4、LPCAT3和GPX4原始研究
+1.0.0,EMMA_LIPID_PEROX_SUSCEPTIBILITY_V1,多不饱和脂质过氧化易感性,4,https://doi.org/10.1038/nchembio.2239,Reactome ferroptosis；GO/MSigDB；ACSL4、LPCAT3和GPX4原始研究
+1.0.0,EMMA_LIPID_PEROX_SUSCEPTIBILITY_V1,多不饱和脂质过氧化易感性,5,https://doi.org/10.1016/j.cell.2015.03.032,Reactome ferroptosis；GO/MSigDB；ACSL4、LPCAT3和GPX4原始研究
+1.0.0,EMMA_LIPID_PEROX_SUSCEPTIBILITY_V1,多不饱和脂质过氧化易感性,6,https://doi.org/10.1016/j.cell.2013.12.010,Reactome ferroptosis；GO/MSigDB；ACSL4、LPCAT3和GPX4原始研究
+1.0.0,EMMA_CRISTAE_MICOS_V1,OPA1-MICOS线粒体嵴与膜结构,1,https://www.broadinstitute.org/mitocarta/mitocarta30-inventory-mammalian-mitochondrial-proteins-and-pathways,MitoCarta亚线粒体定位；GO；MICOS/OPA1结构机制研究
+1.0.0,EMMA_CRISTAE_MICOS_V1,OPA1-MICOS线粒体嵴与膜结构,2,https://doi.org/10.1093/nar/gkaa1011,MitoCarta亚线粒体定位；GO；MICOS/OPA1结构机制研究
+1.0.0,EMMA_CRISTAE_MICOS_V1,OPA1-MICOS线粒体嵴与膜结构,3,https://www.ebi.ac.uk/QuickGO/term/GO:0042407,MitoCarta亚线粒体定位；GO；MICOS/OPA1结构机制研究
+1.0.0,EMMA_CRISTAE_MICOS_V1,OPA1-MICOS线粒体嵴与膜结构,4,https://doi.org/10.1038/s41419-020-03152-y,MitoCarta亚线粒体定位；GO；MICOS/OPA1结构机制研究
+1.0.0,EMMA_CRISTAE_MICOS_V1,OPA1-MICOS线粒体嵴与膜结构,5,https://doi.org/10.1016/j.molcel.2011.09.004,MitoCarta亚线粒体定位；GO；MICOS/OPA1结构机制研究
+1.0.0,EMMA_PHB_COMPLEX_AXIS_V1,PHB-OPA1内膜支架与蛋白酶轴,1,https://www.broadinstitute.org/mitocarta/mitocarta30-inventory-mammalian-mitochondrial-proteins-and-pathways,MitoCarta；PHB1/2复合体原始机制研究；内膜蛋白酶直接功能
+1.0.0,EMMA_PHB_COMPLEX_AXIS_V1,PHB-OPA1内膜支架与蛋白酶轴,2,https://doi.org/10.1093/nar/gkaa1011,MitoCarta；PHB1/2复合体原始机制研究；内膜蛋白酶直接功能
+1.0.0,EMMA_PHB_COMPLEX_AXIS_V1,PHB-OPA1内膜支架与蛋白酶轴,3,https://doi.org/10.1101/gad.460708,MitoCarta；PHB1/2复合体原始机制研究；内膜蛋白酶直接功能
+1.0.0,EMMA_PHB_COMPLEX_AXIS_V1,PHB-OPA1内膜支架与蛋白酶轴,4,https://pubmed.ncbi.nlm.nih.gov/18258228/,MitoCarta；PHB1/2复合体原始机制研究；内膜蛋白酶直接功能
+1.0.0,EMMA_MTDNA_NUCLEOID_V1,ATAD3A-TFAM线粒体核样体组织,1,https://www.broadinstitute.org/mitocarta/mitocarta30-inventory-mammalian-mitochondrial-proteins-and-pathways,MitoCarta核样体注释；GO；ATAD3A与TFAM原始结构/机制研究
+1.0.0,EMMA_MTDNA_NUCLEOID_V1,ATAD3A-TFAM线粒体核样体组织,2,https://doi.org/10.1093/nar/gkaa1011,MitoCarta核样体注释；GO；ATAD3A与TFAM原始结构/机制研究
+1.0.0,EMMA_MTDNA_NUCLEOID_V1,ATAD3A-TFAM线粒体核样体组织,3,https://www.ebi.ac.uk/QuickGO/term/GO:0042645,MitoCarta核样体注释；GO；ATAD3A与TFAM原始结构/机制研究
+1.0.0,EMMA_MTDNA_NUCLEOID_V1,ATAD3A-TFAM线粒体核样体组织,4,https://doi.org/10.1083/jcb.200609158,MitoCarta核样体注释；GO；ATAD3A与TFAM原始结构/机制研究
+1.0.0,EMMA_MTDNA_NUCLEOID_V1,ATAD3A-TFAM线粒体核样体组织,5,https://doi.org/10.1073/pnas.1512131112,MitoCarta核样体注释；GO；ATAD3A与TFAM原始结构/机制研究
+1.0.0,EMMA_MTDNA_NUCLEOID_V1,ATAD3A-TFAM线粒体核样体组织,6,https://pmc.ncbi.nlm.nih.gov/articles/PMC9704698/,MitoCarta核样体注释；GO；ATAD3A与TFAM原始结构/机制研究
+1.0.0,EMMA_MTDNA_MAINTENANCE_V1,mtDNA复制、转录与损伤处理,1,https://www.broadinstitute.org/mitocarta/mitocarta30-inventory-mammalian-mitochondrial-proteins-and-pathways,MitoCarta mtDNA维护；Reactome链异步复制；GO复制/转录；直接酶功能
+1.0.0,EMMA_MTDNA_MAINTENANCE_V1,mtDNA复制、转录与损伤处理,2,https://doi.org/10.1093/nar/gkaa1011,MitoCarta mtDNA维护；Reactome链异步复制；GO复制/转录；直接酶功能
+1.0.0,EMMA_MTDNA_MAINTENANCE_V1,mtDNA复制、转录与损伤处理,3,https://reactome.org/content/detail/R-HSA-9913635,MitoCarta mtDNA维护；Reactome链异步复制；GO复制/转录；直接酶功能
+1.0.0,EMMA_MTDNA_MAINTENANCE_V1,mtDNA复制、转录与损伤处理,4,https://www.ebi.ac.uk/QuickGO/term/GO:0006264,MitoCarta mtDNA维护；Reactome链异步复制；GO复制/转录；直接酶功能
+1.0.0,EMMA_MTDNA_MAINTENANCE_V1,mtDNA复制、转录与损伤处理,5,https://www.ebi.ac.uk/QuickGO/term/GO:0006390,MitoCarta mtDNA维护；Reactome链异步复制；GO复制/转录；直接酶功能
+1.0.0,EMMA_MOMP_PERMEABILITY_V1,线粒体外膜通透化与孔道应激,1,https://reactome.org/content/detail/R-HSA-109606,Reactome/GO凋亡；BAX/BAK大孔和PPIF通透性转换机制研究
+1.0.0,EMMA_MOMP_PERMEABILITY_V1,线粒体外膜通透化与孔道应激,2,https://www.ebi.ac.uk/QuickGO/term/GO:0097345,Reactome/GO凋亡；BAX/BAK大孔和PPIF通透性转换机制研究
+1.0.0,EMMA_MOMP_PERMEABILITY_V1,线粒体外膜通透化与孔道应激,3,https://doi.org/10.1126/science.aao6047,Reactome/GO凋亡；BAX/BAK大孔和PPIF通透性转换机制研究
+1.0.0,EMMA_MOMP_PERMEABILITY_V1,线粒体外膜通透化与孔道应激,4,https://doi.org/10.1038/nature00893,Reactome/GO凋亡；BAX/BAK大孔和PPIF通透性转换机制研究
+1.0.0,EMMA_MITO_DYNAMICS_TRANSPORT_V1,线粒体融合、分裂与微管运输,1,https://www.broadinstitute.org/mitocarta/mitocarta30-inventory-mammalian-mitochondrial-proteins-and-pathways,MitoCarta动力学；Reactome mitofusin/RHOT1；GO线粒体组织
+1.0.0,EMMA_MITO_DYNAMICS_TRANSPORT_V1,线粒体融合、分裂与微管运输,2,https://doi.org/10.1093/nar/gkaa1011,MitoCarta动力学；Reactome mitofusin/RHOT1；GO线粒体组织
+1.0.0,EMMA_MITO_DYNAMICS_TRANSPORT_V1,线粒体融合、分裂与微管运输,3,https://reactome.org/content/detail/R-HSA-992703,MitoCarta动力学；Reactome mitofusin/RHOT1；GO线粒体组织
+1.0.0,EMMA_MITO_DYNAMICS_TRANSPORT_V1,线粒体融合、分裂与微管运输,4,https://reactome.org/content/detail/R-HSA-9013425,MitoCarta动力学；Reactome mitofusin/RHOT1；GO线粒体组织
+1.0.0,EMMA_MITO_DYNAMICS_TRANSPORT_V1,线粒体融合、分裂与微管运输,5,https://www.ebi.ac.uk/QuickGO/term/GO:0007005,MitoCarta动力学；Reactome mitofusin/RHOT1；GO线粒体组织
+1.0.0,EMMA_MITOPHAGY_QC_V1,选择性线粒体自噬与损伤识别,1,https://www.broadinstitute.org/mitocarta/mitocarta30-inventory-mammalian-mitochondrial-proteins-and-pathways,MitoCarta质量控制；Reactome/GO mitophagy；PINK1/Parkin、FUNDC1和受体机制研究
+1.0.0,EMMA_MITOPHAGY_QC_V1,选择性线粒体自噬与损伤识别,2,https://doi.org/10.1093/nar/gkaa1011,MitoCarta质量控制；Reactome/GO mitophagy；PINK1/Parkin、FUNDC1和受体机制研究
+1.0.0,EMMA_MITOPHAGY_QC_V1,选择性线粒体自噬与损伤识别,3,https://reactome.org/content/detail/R-HSA-5205647,MitoCarta质量控制；Reactome/GO mitophagy；PINK1/Parkin、FUNDC1和受体机制研究
+1.0.0,EMMA_MITOPHAGY_QC_V1,选择性线粒体自噬与损伤识别,4,https://www.ebi.ac.uk/QuickGO/term/GO:0000423,MitoCarta质量控制；Reactome/GO mitophagy；PINK1/Parkin、FUNDC1和受体机制研究
+1.0.0,EMMA_MITOPHAGY_QC_V1,选择性线粒体自噬与损伤识别,5,https://doi.org/10.1038/nature08694,MitoCarta质量控制；Reactome/GO mitophagy；PINK1/Parkin、FUNDC1和受体机制研究
+1.0.0,EMMA_MITOPHAGY_QC_V1,选择性线粒体自噬与损伤识别,6,https://doi.org/10.1038/ncb2422,MitoCarta质量控制；Reactome/GO mitophagy；PINK1/Parkin、FUNDC1和受体机制研究
+1.0.0,EMMA_MITOPHAGY_QC_V1,选择性线粒体自噬与损伤识别,7,https://doi.org/10.1038/nature14893,MitoCarta质量控制；Reactome/GO mitophagy；PINK1/Parkin、FUNDC1和受体机制研究
+1.0.0,EMMA_AUTOPHAGY_LYSOSOME_V1,通用自噬体形成与溶酶体降解,1,https://reactome.org/content/detail/R-HSA-9612973,Reactome自噬/选择性自噬；GO；MSigDB；核心ATG和溶酶体机器
+1.0.0,EMMA_AUTOPHAGY_LYSOSOME_V1,通用自噬体形成与溶酶体降解,2,https://reactome.org/content/detail/R-HSA-9663891,Reactome自噬/选择性自噬；GO；MSigDB；核心ATG和溶酶体机器
+1.0.0,EMMA_AUTOPHAGY_LYSOSOME_V1,通用自噬体形成与溶酶体降解,3,https://www.ebi.ac.uk/QuickGO/term/GO:0006914,Reactome自噬/选择性自噬；GO；MSigDB；核心ATG和溶酶体机器
+1.0.0,EMMA_AUTOPHAGY_LYSOSOME_V1,通用自噬体形成与溶酶体降解,4,https://www.ebi.ac.uk/QuickGO/term/GO:0005764,Reactome自噬/选择性自噬；GO；MSigDB；核心ATG和溶酶体机器
+1.0.0,EMMA_AUTOPHAGY_LYSOSOME_V1,通用自噬体形成与溶酶体降解,5,https://www.gsea-msigdb.org/gsea/msigdb/human/collections.jsp,Reactome自噬/选择性自噬；GO；MSigDB；核心ATG和溶酶体机器
+1.0.0,EMMA_INNATE_MTDNA_IMMUNITY_V1,mtDNA相关DNA感知与先天免疫激活,1,https://reactome.org/content/detail/R-HSA-1834949,Reactome胞质DNA感知；GO/MSigDB干扰素；mtDNA-cGAS/STING、TLR9和NLRP3原始研究
+1.0.0,EMMA_INNATE_MTDNA_IMMUNITY_V1,mtDNA相关DNA感知与先天免疫激活,2,https://www.ebi.ac.uk/QuickGO/term/GO:0140374,Reactome胞质DNA感知；GO/MSigDB干扰素；mtDNA-cGAS/STING、TLR9和NLRP3原始研究
+1.0.0,EMMA_INNATE_MTDNA_IMMUNITY_V1,mtDNA相关DNA感知与先天免疫激活,3,https://www.ebi.ac.uk/QuickGO/term/GO:0060337,Reactome胞质DNA感知；GO/MSigDB干扰素；mtDNA-cGAS/STING、TLR9和NLRP3原始研究
+1.0.0,EMMA_INNATE_MTDNA_IMMUNITY_V1,mtDNA相关DNA感知与先天免疫激活,4,https://www.gsea-msigdb.org/gsea/msigdb/human/collections.jsp,Reactome胞质DNA感知；GO/MSigDB干扰素；mtDNA-cGAS/STING、TLR9和NLRP3原始研究
+1.0.0,EMMA_INNATE_MTDNA_IMMUNITY_V1,mtDNA相关DNA感知与先天免疫激活,5,https://doi.org/10.1016/j.cell.2015.01.011,Reactome胞质DNA感知；GO/MSigDB干扰素；mtDNA-cGAS/STING、TLR9和NLRP3原始研究
+1.0.0,EMMA_INNATE_MTDNA_IMMUNITY_V1,mtDNA相关DNA感知与先天免疫激活,6,https://doi.org/10.1038/nature10992,Reactome胞质DNA感知；GO/MSigDB干扰素；mtDNA-cGAS/STING、TLR9和NLRP3原始研究
+1.0.0,EMMA_INNATE_MTDNA_IMMUNITY_V1,mtDNA相关DNA感知与先天免疫激活,7,https://doi.org/10.1016/j.immuni.2012.01.009,Reactome胞质DNA感知；GO/MSigDB干扰素；mtDNA-cGAS/STING、TLR9和NLRP3原始研究
+1.0.0,EMMA_ENDOTHELIAL_BARRIER_V1,内皮连接与屏障完整性,1,https://www.ebi.ac.uk/QuickGO/term/GO:0061028,GO连接/黏附；MSigDB；VE-cadherin/CLDN5机制与人类血管细胞图谱
+1.0.0,EMMA_ENDOTHELIAL_BARRIER_V1,内皮连接与屏障完整性,2,https://www.ebi.ac.uk/QuickGO/term/GO:0007155,GO连接/黏附；MSigDB；VE-cadherin/CLDN5机制与人类血管细胞图谱
+1.0.0,EMMA_ENDOTHELIAL_BARRIER_V1,内皮连接与屏障完整性,3,https://www.gsea-msigdb.org/gsea/msigdb/human/collections.jsp,GO连接/黏附；MSigDB；VE-cadherin/CLDN5机制与人类血管细胞图谱
+1.0.0,EMMA_ENDOTHELIAL_BARRIER_V1,内皮连接与屏障完整性,4,https://doi.org/10.1083/jcb.200805175,GO连接/黏附；MSigDB；VE-cadherin/CLDN5机制与人类血管细胞图谱
+1.0.0,EMMA_ENDOTHELIAL_BARRIER_V1,内皮连接与屏障完整性,5,https://doi.org/10.1038/s41591-024-03376-x,GO连接/黏附；MSigDB；VE-cadherin/CLDN5机制与人类血管细胞图谱
+1.0.0,EMMA_ENDOTHELIAL_PROCOAG_ACTIVATION_V1,内皮炎症活化、白细胞黏附与促凝,1,https://reactome.org/content/detail/R-HSA-76002,Reactome止血；GO凝血/黏附；MSigDB炎症；内皮凝血权威综述与机制研究
+1.0.0,EMMA_ENDOTHELIAL_PROCOAG_ACTIVATION_V1,内皮炎症活化、白细胞黏附与促凝,2,https://www.ebi.ac.uk/QuickGO/term/GO:0007596,Reactome止血；GO凝血/黏附；MSigDB炎症；内皮凝血权威综述与机制研究
+1.0.0,EMMA_ENDOTHELIAL_PROCOAG_ACTIVATION_V1,内皮炎症活化、白细胞黏附与促凝,3,https://www.ebi.ac.uk/QuickGO/term/GO:0007155,Reactome止血；GO凝血/黏附；MSigDB炎症；内皮凝血权威综述与机制研究
+1.0.0,EMMA_ENDOTHELIAL_PROCOAG_ACTIVATION_V1,内皮炎症活化、白细胞黏附与促凝,4,https://www.gsea-msigdb.org/gsea/msigdb/human/collections.jsp,Reactome止血；GO凝血/黏附；MSigDB炎症；内皮凝血权威综述与机制研究
+1.0.0,EMMA_ENDOTHELIAL_PROCOAG_ACTIVATION_V1,内皮炎症活化、白细胞黏附与促凝,5,https://pmc.ncbi.nlm.nih.gov/articles/PMC3233666/,Reactome止血；GO凝血/黏附；MSigDB炎症；内皮凝血权威综述与机制研究
+1.0.0,EMMA_ENDOTHELIAL_PROCOAG_ACTIVATION_V1,内皮炎症活化、白细胞黏附与促凝,6,https://pmc.ncbi.nlm.nih.gov/articles/PMC7212260/,Reactome止血；GO凝血/黏附；MSigDB炎症；内皮凝血权威综述与机制研究
+1.0.0,EMMA_ENDOTHELIAL_ANTITHROMBOTIC_V1,内皮抗凝与纤溶保护,1,https://www.ebi.ac.uk/QuickGO/term/GO:0030195,GO抗凝/纤溶；MSigDB；EPCR体内机制研究；内皮凝血权威综述
+1.0.0,EMMA_ENDOTHELIAL_ANTITHROMBOTIC_V1,内皮抗凝与纤溶保护,2,https://www.ebi.ac.uk/QuickGO/term/GO:0051918,GO抗凝/纤溶；MSigDB；EPCR体内机制研究；内皮凝血权威综述
+1.0.0,EMMA_ENDOTHELIAL_ANTITHROMBOTIC_V1,内皮抗凝与纤溶保护,3,https://www.gsea-msigdb.org/gsea/msigdb/human/collections.jsp,GO抗凝/纤溶；MSigDB；EPCR体内机制研究；内皮凝血权威综述
+1.0.0,EMMA_ENDOTHELIAL_ANTITHROMBOTIC_V1,内皮抗凝与纤溶保护,4,https://pubmed.ncbi.nlm.nih.gov/11238108/,GO抗凝/纤溶；MSigDB；EPCR体内机制研究；内皮凝血权威综述
+1.0.0,EMMA_ENDOTHELIAL_ANTITHROMBOTIC_V1,内皮抗凝与纤溶保护,5,https://pmc.ncbi.nlm.nih.gov/articles/PMC7212260/,GO抗凝/纤溶；MSigDB；EPCR体内机制研究；内皮凝血权威综述

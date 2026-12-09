@@ -1,0 +1,4 @@
+cohort_id,accession,decision,reason,reconsideration_trigger
+PAH_cultured_EC,GSE185479,exclude_primary_discovery,"Cultured isolated pulmonary arterial endothelial cells; useful only for perturbation or disease-direction support","None for primary tissue discovery"
+Athero_calcified_small,GSE159677,supportive_only,"Only three donors with paired plaque core and adjacent tissue; adjacent tissue is not a healthy donor control","Use for within-donor paired sensitivity analysis"
+Athero_immune_small,GSE224273,supportive_only,"Six inferred donors and immune-focused design; only two symptomatic donors","Use for cell-interaction or qualitative replication if endothelial counts suffice"

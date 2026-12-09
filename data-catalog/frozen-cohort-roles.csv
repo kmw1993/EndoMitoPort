@@ -1,0 +1,13 @@
+cohort_id,quality_score,hard_exclusion,frozen_role,role_class,access_status,download_priority,decision_note
+GSE159677,16,false,arterial_discovery,primary_or_high_priority_validation,public,1,paired plaque core and adjacent tissue; adjacent is not healthy; only three donors
+GSE131778,14,false,arterial_replication_1,validation_or_reference,public,1,no healthy comparator; state projection only
+GSE155512,11,false,arterial_replication_2_supportive,supportive_or_exploratory,public,1,no healthy comparator; endothelial coverage must be audited
+GSE169471,18,false,pah_discovery,primary_or_high_priority_validation,public,1,some donors have multiple libraries; all donor material must remain grouped
+GSE210248,17,false,pah_replication,primary_or_high_priority_validation,public,1,integrated object plus separate metadata; donor is unit
+GSE228643,17,false,pah_cross_etiology,primary_or_high_priority_validation,public,1,small cohort; cross-etiology projection only
+GSE183852,20,false,cardiac_generalization_locked_projection,primary_or_high_priority_validation,public,2,state projection only; no retraining; large dense CSV
+GSE294466,20,false,arterial_spatial_validation_deferred_storage,primary_or_high_priority_validation,public,blocked,archive exceeds available disk; selective sample ZIPs are 2-10 GB each
+EGAD50000002681,16,false,pah_spatial_optional_controlled,primary_or_high_priority_validation,controlled,blocked,requires DAC approval; not a completion prerequisite
+GSE122042,NA,false,real_perturbation_opa1,perturbation_support,public,1,Cultured or non-primary discovery material; direction validation only.
+GSE297418,NA,false,real_perturbation_mitoperturb,perturbation_support,public,1,Cultured or non-primary discovery material; direction validation only.
+GSE277816,NA,false,real_perturbation_sting_ortholog_support,perturbation_support,public,1,Cultured or non-primary discovery material; direction validation only.
